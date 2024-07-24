@@ -1,1 +1,2 @@
-Welcome to the ApiApplication wiki!
+
+Welcome to the API Application wiki!
